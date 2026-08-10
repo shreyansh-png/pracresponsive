@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+.parents {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+}
+
+.inner {
+    flex-shrink: 0;
+    display: flex;
+    animation: runcnt 12s linear infinite;
+}
+
+h4 {
+    font-size: 28px;        /* increased size */
+    padding: 18px 26px;     /* increased size */
+    margin-right: 20px;     /* spacing between items */
+    white-space: nowrap;
+}
+
+@keyframes runcnt {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+hover.parents:hover .inner {
+    animation-play-state: paused;
+}
