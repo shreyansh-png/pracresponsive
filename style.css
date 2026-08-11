@@ -1,42 +1,1237 @@
+/* =========================================
+   RESET
+========================================= */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
     width: 100%;
-    height: 100%;
+    min-height: 100%;
 }
 
-.parents {
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+main {
     width: 100%;
-    overflow: hidden;
+    min-height: 100vh;
+    background-color: #fbf9eb;
+}
+
+
+/* =========================================
+   SALE BANNER
+   Hidden on desktop
+========================================= */
+
+.sale-banner {
+    display: none;
+}
+
+
+/* =========================================
+   DESKTOP NAVBAR
+========================================= */
+
+nav {
+    width: min(100%, 1440px);
+    height: 60px;
+
+    background-color: white;
+
     display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0.5rem 1rem;
+
+    border-radius: 0 0 1rem 1rem;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
 }
 
-.inner {
+
+/* =========================================
+   DESKTOP LEFT
+========================================= */
+
+.nav-part1 {
+    width: 33%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 1.2rem;
+}
+
+.nav-part1 h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.nav-part2 {
+    width: 80px;
     flex-shrink: 0;
-    display: flex;
-    animation: runcnt 12s linear infinite;
 }
 
-h4 {
-    font-size: 28px;        /* increased size */
-    padding: 18px 26px;     /* increased size */
-    margin-right: 20px;     /* spacing between items */
+.nav-part2 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* =========================================
+   DESKTOP RIGHT
+========================================= */
+
+.nav-part3 {
+    width: 33%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 1.2rem;
+}
+
+.nav-part3 h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nav-part3 i {
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   MOBILE ELEMENTS
+   Hidden on desktop
+========================================= */
+
+.mobile-menu,
+.mobile-icons {
+    display: none;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+#section-01 {
+    width: 100%;
+    min-height: 80vh;
+
+    position: relative;
+
+    background-image: url("https://www.twoleavestea.com/cdn/shop/files/ceremonial_sticks_mobile.webp?v=1786369588&width=900.0");
+
+    background-size: cover;
+    background-position: center 15%;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 4rem 2rem;
+}
+
+
+/* =========================================
+   HERO HEADING
+========================================= */
+
+#section-01 h1 {
+    color: white;
+
+    font-size: clamp(2rem, 4vw, 4rem);
+
+    font-weight: 400;
+
+    line-height: 1.1;
+
+    max-width: 100%;
+
+    margin-bottom: 2rem;
+}
+
+
+/* =========================================
+   HERO DESCRIPTION
+========================================= */
+
+#s1-h2-1 {
+    color: white;
+
+    width: min(30rem, 45%);
+
+    font-size: clamp(1rem, 1.5vw, 1.3rem);
+
+    font-weight: 400;
+
+    line-height: 1.4;
+
+    margin-bottom: 1.5rem;
+}
+
+
+/* =========================================
+   OFFER CODE
+========================================= */
+
+#s1-h2-2 {
+    color: black;
+
+    font-size: clamp(1rem, 1.5vw, 1.3rem);
+
+    font-weight: 700;
+
+    line-height: 1.3;
+
+    margin-bottom: 1.5rem;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+#section-01 button {
+    background-color: black;
+
+    color: white;
+
+    padding: 0.7rem 1.5rem;
+
+    border: none;
+
+    border-radius: 0.5rem;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+#section-01 button:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   TABLET / MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+
+    /* =========================================
+       SALE BANNER
+    ========================================= */
+
+    .sale-banner {
+        display: block;
+
+        width: 100%;
+
+        background-color: #29275f;
+
+        color: white;
+
+        text-align: center;
+
+        padding: 0.45rem 0.8rem;
+
+        font-size: 0.72rem;
+
+        font-weight: 700;
+
+        line-height: 1.4;
+
+        letter-spacing: 0.04rem;
+    }
+
+
+    /* =========================================
+       MOBILE NAVBAR
+    ========================================= */
+
+    nav {
+        width: calc(100% - 24px);
+
+        height: 88px;
+
+        margin: 18px 12px 0;
+
+        padding: 0 18px;
+
+        background-color: white;
+
+        border-radius: 17px;
+
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        z-index: 100;
+    }
+
+
+    /* =========================================
+       HIDE DESKTOP NAV
+    ========================================= */
+
+    .nav-part1,
+    .nav-part3 {
+        display: none;
+    }
+
+
+    /* =========================================
+       HAMBURGER
+    ========================================= */
+
+    .mobile-menu {
+        width: 33%;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: flex-start;
+
+        font-size: 2rem;
+
+        cursor: pointer;
+    }
+
+    .mobile-menu i {
+        font-size: 2rem;
+    }
+
+
+    /* =========================================
+       MOBILE LOGO
+    ========================================= */
+
+    .nav-part2 {
+        width: 125px;
+
+        position: absolute;
+
+        left: 50%;
+
+        transform: translateX(-50%);
+    }
+
+    .nav-part2 img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+
+    /* =========================================
+       MOBILE RIGHT ICONS
+    ========================================= */
+
+    .mobile-icons {
+        width: 33%;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: flex-end;
+
+        gap: 1rem;
+    }
+
+
+    .mobile-icons > i {
+        font-size: 2rem;
+
+        cursor: pointer;
+    }
+
+
+    /* =========================================
+       SHOPPING BAG
+    ========================================= */
+
+    .bag-icon {
+        position: relative;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+    }
+
+    .bag-icon > i {
+        font-size: 2rem;
+
+        cursor: pointer;
+    }
+
+
+    /* =========================================
+       BAG NUMBER
+    ========================================= */
+
+    .bag-icon span {
+        position: absolute;
+
+        top: -7px;
+        right: -7px;
+
+        width: 21px;
+        height: 21px;
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        background-color: #ffbf00;
+
+        color: black;
+
+        border: 1px solid black;
+
+        border-radius: 50%;
+
+        font-size: 0.7rem;
+    }
+
+
+    /* =========================================
+       MOBILE HERO
+    ========================================= */
+
+    #section-01 {
+        width: 100%;
+
+        min-height: 100vh;
+
+        padding: 9rem 1.2rem 3rem;
+
+        justify-content: flex-start;
+
+        background-size: cover;
+
+        background-position: center top;
+
+        background-repeat: no-repeat;
+    }
+
+
+    /* =========================================
+       MOBILE H1
+    ========================================= */
+
+    #section-01 h1 {
+        font-size: clamp(2.4rem, 10vw, 3.5rem);
+
+        line-height: 1.05;
+
+        max-width: 95%;
+
+        margin-bottom: 1.8rem;
+    }
+
+
+    /* =========================================
+       MOBILE DESCRIPTION
+    ========================================= */
+
+    #s1-h2-1 {
+        width: 100%;
+
+        max-width: 500px;
+
+        font-size: 1rem;
+
+        line-height: 1.4;
+
+        margin-bottom: 1.5rem;
+    }
+
+
+    /* =========================================
+       MOBILE OFFER
+    ========================================= */
+
+    #s1-h2-2 {
+        font-size: 1rem;
+
+        line-height: 1.4;
+
+        margin-bottom: 1.5rem;
+
+        color: black;
+    }
+
+
+    /* =========================================
+       MOBILE BUTTON
+    ========================================= */
+
+    #section-01 button {
+        width: 100%;
+
+        max-width: 500px;
+
+        padding: 0.85rem 1rem;
+
+        border-radius: 2rem;
+
+        font-size: 1rem;
+    }
+}
+
+
+/* =====================================================
+   SMALL PHONES
+===================================================== */
+
+@media (max-width: 480px) {
+
+
+    /* =========================================
+       SALE BANNER
+    ========================================= */
+
+    .sale-banner {
+        font-size: 0.68rem;
+
+        padding: 0.45rem 0.5rem;
+    }
+
+
+    /* =========================================
+       NAV
+    ========================================= */
+
+    nav {
+        height: 88px;
+
+        margin: 14px 10px 0;
+
+        width: calc(100% - 20px);
+
+        padding: 0 15px;
+
+        border-radius: 17px;
+    }
+
+
+    /* =========================================
+       HAMBURGER
+    ========================================= */
+
+    .mobile-menu {
+        width: 30%;
+    }
+
+    .mobile-menu i {
+        font-size: 1.8rem;
+    }
+
+
+    /* =========================================
+       LOGO
+    ========================================= */
+
+    .nav-part2 {
+        width: 120px;
+    }
+
+
+    /* =========================================
+       ICONS
+    ========================================= */
+
+    .mobile-icons {
+        width: 30%;
+
+        gap: 0.7rem;
+    }
+
+    .mobile-icons > i {
+        font-size: 1.8rem;
+    }
+
+    .bag-icon > i {
+        font-size: 1.8rem;
+    }
+
+
+    /* =========================================
+       HERO
+    ========================================= */
+
+    #section-01 {
+        min-height: 100vh;
+
+        padding: 9rem 1.1rem 3rem;
+
+        background-position: center top;
+    }
+
+
+    /* =========================================
+       HEADING
+    ========================================= */
+
+    #section-01 h1 {
+        font-size: 2.5rem;
+
+        max-width: 95%;
+
+        margin-bottom: 1.5rem;
+    }
+
+
+    /* =========================================
+       DESCRIPTION
+    ========================================= */
+
+    #s1-h2-1 {
+        font-size: 0.95rem;
+
+        max-width: 100%;
+
+        margin-bottom: 1.3rem;
+    }
+
+
+    /* =========================================
+       OFFER
+    ========================================= */
+
+    #s1-h2-2 {
+        font-size: 0.95rem;
+
+        margin-bottom: 1.3rem;
+    }
+
+
+    /* =========================================
+       BUTTON
+    ========================================= */
+
+    #section-01 button {
+        width: 100%;
+
+        padding: 0.8rem;
+
+        font-size: 1rem;
+    }
+}
+
+====================================== */
+
+.best-sellers {
+    width: 100%;
+
+    padding: 5rem 3vw 4rem;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.section-heading {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 4rem;
+}
+
+
+.section-heading h2 {
+    display: inline-block;
+
+    padding: 0.35rem 0.7rem;
+
+    background-color: #c77be5;
+
+    border: 2px solid #222;
+    border-radius: 5px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: clamp(2rem, 4vw, 4rem);
+
+    font-weight: 900;
+
+    letter-spacing: -0.05em;
+
+    transform: rotate(-2deg);
+}
+
+
+/* =========================================
+   PRODUCT CONTAINER
+
+   THIS IS THE IMPORTANT PART
+========================================= */
+
+.products-container {
+
+    width: 100%;
+
+    display: flex;
+
+    gap: 1.3rem;
+
+    overflow-x: auto;
+
+    overflow-y: hidden;
+
+    scroll-behavior: smooth;
+
+    /*
+       Allows natural touch scrolling
+       on phones.
+    */
+    touch-action: pan-x;
+
+    /*
+       Hide scrollbar
+    */
+    scrollbar-width: none;
+}
+
+
+/* Chrome / Safari */
+
+.products-container::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* =========================================
+   PRODUCT CARD
+========================================= */
+
+.product-card {
+
+    /*
+       DON'T LET FLEXBOX SHRINK THE CARD.
+
+       0 grow
+       0 shrink
+       380px basis
+    */
+
+    flex: 0 0 380px;
+
+    min-width: 0;
+}
+
+
+/* =========================================
+   PRODUCT IMAGE / VISUAL AREA
+========================================= */
+
+.product-visual {
+
+    width: 100%;
+
+    height: 425px;
+
+    position: relative;
+
+    border: 1px solid #555;
+
+    border-radius: 9px;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+/* =========================================
+   CARD BACKGROUND COLORS
+========================================= */
+
+.green-card {
+    background-color: #c4fa8d;
+}
+
+
+.matcha-card {
+    background-color: #c9f58e;
+}
+
+
+.peppermint-card {
+    background-color: #a9e8c0;
+}
+
+
+.earl-card {
+    background-color: #bfd6f4;
+}
+
+
+.gift-card {
+    background-color: #f5d486;
+}
+
+
+/* =========================================
+   PRODUCT IMAGE
+========================================= */
+
+.product-visual img {
+
+    width: 72%;
+    height: 72%;
+
+    object-fit: contain;
+
+    display: block;
+
+    transition: transform 0.3s ease;
+}
+
+
+.product-card:hover
+.product-visual img {
+
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   CATEGORY BADGE
+========================================= */
+
+.category {
+
+    position: absolute;
+
+    top: 1rem;
+    left: 1rem;
+
+    z-index: 2;
+
+    background-color: white;
+
+    border: 1px solid #555;
+
+    border-radius: 5px;
+
+    padding: 0.4rem 0.5rem;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+
     white-space: nowrap;
 }
 
-@keyframes runcnt {
-    from {
-        transform: translateX(0);
+
+/* =========================================
+   RATING
+========================================= */
+
+.rating {
+
+    position: absolute;
+
+    top: 1.15rem;
+    right: 1rem;
+
+    z-index: 2;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.85rem;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   ADD BUTTON
+========================================= */
+
+.add-button {
+
+    position: absolute;
+
+    right: 1rem;
+    bottom: 1rem;
+
+    width: 58px;
+    height: 58px;
+
+    background-color: white;
+
+    border: 1px solid #555;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.9rem;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.add-button span {
+
+    font-size: 1.4rem;
+
+    line-height: 0.9;
+}
+
+
+.add-button:hover {
+
+    background-color: #f2f2f2;
+
+    transform: scale(1.05);
+}
+
+
+/* =========================================
+   PRODUCT INFORMATION
+========================================= */
+
+.product-info {
+
+    padding-top: 1rem;
+}
+
+
+.product-info h3 {
+
+    font-size: clamp(1.2rem, 1.5vw, 1.6rem);
+
+    font-weight: 400;
+
+    line-height: 1.15;
+
+    margin-bottom: 0.8rem;
+}
+
+
+.price {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.95rem;
+
+    margin-bottom: 0.7rem;
+}
+
+
+.description {
+
+    max-width: 95%;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 0.9rem;
+
+    line-height: 1.35;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .best-sellers {
+
+        padding: 4rem 1.5rem 3rem;
     }
-    to {
-        transform: translateX(-100%);
+
+
+    .section-heading {
+
+        margin-bottom: 3rem;
+    }
+
+
+    .product-card {
+
+        flex: 0 0 330px;
+    }
+
+
+    .product-visual {
+
+        height: 370px;
     }
 }
 
-hover.parents:hover .inner {
-    animation-play-state: paused;
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .best-sellers {
+
+        padding: 3rem 0 3rem;
+    }
+
+
+    /* -----------------------------
+       HEADING
+    ----------------------------- */
+
+    .section-heading {
+
+        padding: 0 1rem;
+
+        margin-bottom: 2.5rem;
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 2rem;
+
+        padding: 0.3rem 0.6rem;
+    }
+
+
+    /* -----------------------------
+       SCROLL CONTAINER
+    ----------------------------- */
+
+    .products-container {
+
+        gap: 0.8rem;
+
+        padding-left: 1rem;
+
+        padding-right: 1rem;
+
+        /*
+           This allows the last card
+           to have some breathing room.
+        */
+        scroll-padding-left: 1rem;
+
+        /*
+           Important for mobile
+        */
+        -webkit-overflow-scrolling: touch;
+    }
+
+
+    /* -----------------------------
+       CARD WIDTH
+
+       About 85% of phone width.
+       This means you see part of
+       the next card, telling the
+       user that it is scrollable.
+    ----------------------------- */
+
+    .product-card {
+
+        flex: 0 0 85vw;
+    }
+
+
+    /* -----------------------------
+       CARD VISUAL
+    ----------------------------- */
+
+    .product-visual {
+
+        height: 380px;
+
+        border-radius: 8px;
+    }
+
+
+    /* -----------------------------
+       PRODUCT IMAGE
+    ----------------------------- */
+
+    .product-visual img {
+
+        width: 70%;
+
+        height: 70%;
+    }
+
+
+    /* -----------------------------
+       CATEGORY
+    ----------------------------- */
+
+    .category {
+
+        top: 0.7rem;
+        left: 0.7rem;
+
+        padding: 0.35rem 0.45rem;
+
+        font-size: 0.7rem;
+    }
+
+
+    /* -----------------------------
+       RATING
+    ----------------------------- */
+
+    .rating {
+
+        top: 0.85rem;
+        right: 0.7rem;
+
+        font-size: 0.7rem;
+    }
+
+
+    /* -----------------------------
+       ADD BUTTON
+    ----------------------------- */
+
+    .add-button {
+
+        right: 0.7rem;
+        bottom: 0.7rem;
+
+        width: 52px;
+        height: 52px;
+    }
+
+
+    /* -----------------------------
+       PRODUCT INFO
+    ----------------------------- */
+
+    .product-info {
+
+        padding-top: 0.8rem;
+    }
+
+
+    .product-info h3 {
+
+        font-size: 1.2rem;
+
+        line-height: 1.15;
+    }
+
+
+    .price {
+
+        font-size: 0.85rem;
+    }
+
+
+    .description {
+
+        font-size: 0.8rem;
+
+        max-width: 95%;
+    }
+}
+
+
+/* =========================================
+   VERY SMALL PHONES
+========================================= */
+
+@media (max-width: 420px) {
+
+    .product-card {
+
+        /*
+           Almost the entire viewport,
+           but still leave a little bit
+           of the next card visible.
+        */
+
+        flex: 0 0 88vw;
+    }
+
+
+    .product-visual {
+
+        height: 350px;
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 1.7rem;
+    }
 }
